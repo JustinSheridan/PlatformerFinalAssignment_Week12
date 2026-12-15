@@ -1,0 +1,1943 @@
+fileFormatVersion: 2
+guid: ead5bf0b065e8544a891bba90398badd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3133856929500212663
+    second: shovelknight_spritesheet_supplement_alternate(1)_0
+  - first:
+      213: 4834848440712765810
+    second: shovelknight_spritesheet_supplement_alternate(1)_1
+  - first:
+      213: -801544454632147118
+    second: shovelknight_spritesheet_supplement_alternate(1)_2
+  - first:
+      213: 215792122578378183
+    second: shovelknight_spritesheet_supplement_alternate(1)_3
+  - first:
+      213: 7532889153798229825
+    second: shovelknight_spritesheet_supplement_alternate(1)_4
+  - first:
+      213: -6261975974473083011
+    second: shovelknight_spritesheet_supplement_alternate(1)_5
+  - first:
+      213: 716925705103156750
+    second: shovelknight_spritesheet_supplement_alternate(1)_6
+  - first:
+      213: 2341105493594266222
+    second: shovelknight_spritesheet_supplement_alternate(1)_7
+  - first:
+      213: 8069760283527866534
+    second: shovelknight_spritesheet_supplement_alternate(1)_8
+  - first:
+      213: 6953911522302216688
+    second: shovelknight_spritesheet_supplement_alternate(1)_9
+  - first:
+      213: 7163693398416841182
+    second: shovelknight_spritesheet_supplement_alternate(1)_10
+  - first:
+      213: -6902113350102299021
+    second: shovelknight_spritesheet_supplement_alternate(1)_11
+  - first:
+      213: -3440578671437999996
+    second: shovelknight_spritesheet_supplement_alternate(1)_12
+  - first:
+      213: 6888153804642143376
+    second: shovelknight_spritesheet_supplement_alternate(1)_13
+  - first:
+      213: 84427136124908185
+    second: shovelknight_spritesheet_supplement_alternate(1)_14
+  - first:
+      213: 8180975100788460438
+    second: shovelknight_spritesheet_supplement_alternate(1)_15
+  - first:
+      213: -744438051032249146
+    second: shovelknight_spritesheet_supplement_alternate(1)_16
+  - first:
+      213: 8454802491893776316
+    second: shovelknight_spritesheet_supplement_alternate(1)_17
+  - first:
+      213: 4692643633412834387
+    second: shovelknight_spritesheet_supplement_alternate(1)_18
+  - first:
+      213: -788254920940699376
+    second: shovelknight_spritesheet_supplement_alternate(1)_19
+  - first:
+      213: 3675869402693167618
+    second: shovelknight_spritesheet_supplement_alternate(1)_20
+  - first:
+      213: 5254152592175065933
+    second: shovelknight_spritesheet_supplement_alternate(1)_21
+  - first:
+      213: -7447116687597479246
+    second: shovelknight_spritesheet_supplement_alternate(1)_22
+  - first:
+      213: 8295046438043735330
+    second: shovelknight_spritesheet_supplement_alternate(1)_23
+  - first:
+      213: -178977851183566468
+    second: shovelknight_spritesheet_supplement_alternate(1)_24
+  - first:
+      213: 8780545421294020610
+    second: shovelknight_spritesheet_supplement_alternate(1)_25
+  - first:
+      213: -4570659167217176584
+    second: shovelknight_spritesheet_supplement_alternate(1)_26
+  - first:
+      213: 7128744482844211255
+    second: shovelknight_spritesheet_supplement_alternate(1)_27
+  - first:
+      213: 4936991237789309192
+    second: shovelknight_spritesheet_supplement_alternate(1)_28
+  - first:
+      213: -2474086673419971777
+    second: shovelknight_spritesheet_supplement_alternate(1)_29
+  - first:
+      213: 6406227292622002952
+    second: shovelknight_spritesheet_supplement_alternate(1)_30
+  - first:
+      213: 851347328651345055
+    second: shovelknight_spritesheet_supplement_alternate(1)_31
+  - first:
+      213: -8078541908109546994
+    second: shovelknight_spritesheet_supplement_alternate(1)_32
+  - first:
+      213: 766875111281406213
+    second: shovelknight_spritesheet_supplement_alternate(1)_33
+  - first:
+      213: 3297275638684692494
+    second: shovelknight_spritesheet_supplement_alternate(1)_34
+  - first:
+      213: -9014730701195951980
+    second: shovelknight_spritesheet_supplement_alternate(1)_35
+  - first:
+      213: -713960411527467048
+    second: shovelknight_spritesheet_supplement_alternate(1)_36
+  - first:
+      213: -6618280264476294333
+    second: shovelknight_spritesheet_supplement_alternate(1)_37
+  - first:
+      213: -9201988495815658857
+    second: shovelknight_spritesheet_supplement_alternate(1)_38
+  - first:
+      213: -5738950879192270042
+    second: shovelknight_spritesheet_supplement_alternate(1)_39
+  - first:
+      213: -965583105238710323
+    second: shovelknight_spritesheet_supplement_alternate(1)_40
+  - first:
+      213: 5921467004715995969
+    second: shovelknight_spritesheet_supplement_alternate(1)_41
+  - first:
+      213: 4730480924980407536
+    second: shovelknight_spritesheet_supplement_alternate(1)_42
+  - first:
+      213: 8662963127211391707
+    second: shovelknight_spritesheet_supplement_alternate(1)_43
+  - first:
+      213: -423810646779101062
+    second: shovelknight_spritesheet_supplement_alternate(1)_44
+  - first:
+      213: 6675902659154578461
+    second: shovelknight_spritesheet_supplement_alternate(1)_45
+  - first:
+      213: 3702519497486052988
+    second: shovelknight_spritesheet_supplement_alternate(1)_46
+  - first:
+      213: 4798355009070414506
+    second: shovelknight_spritesheet_supplement_alternate(1)_47
+  - first:
+      213: -5058877766674276162
+    second: shovelknight_spritesheet_supplement_alternate(1)_48
+  - first:
+      213: -1509966566978588870
+    second: shovelknight_spritesheet_supplement_alternate(1)_49
+  - first:
+      213: -3316050354713871830
+    second: shovelknight_spritesheet_supplement_alternate(1)_50
+  - first:
+      213: -5317924738658145313
+    second: shovelknight_spritesheet_supplement_alternate(1)_51
+  - first:
+      213: 4140638312422624193
+    second: shovelknight_spritesheet_supplement_alternate(1)_52
+  - first:
+      213: -5668010065345143539
+    second: shovelknight_spritesheet_supplement_alternate(1)_53
+  - first:
+      213: 4843339708077003397
+    second: shovelknight_spritesheet_supplement_alternate(1)_54
+  - first:
+      213: -6890370595886767341
+    second: shovelknight_spritesheet_supplement_alternate(1)_55
+  - first:
+      213: -631625323233571113
+    second: shovelknight_spritesheet_supplement_alternate(1)_56
+  - first:
+      213: 712855857488484175
+    second: shovelknight_spritesheet_supplement_alternate(1)_57
+  - first:
+      213: 7401201555909802537
+    second: shovelknight_spritesheet_supplement_alternate(1)_58
+  - first:
+      213: -8398115624649190399
+    second: shovelknight_spritesheet_supplement_alternate(1)_59
+  - first:
+      213: 7805249684751413964
+    second: shovelknight_spritesheet_supplement_alternate(1)_60
+  - first:
+      213: -2173410165706277644
+    second: shovelknight_spritesheet_supplement_alternate(1)_61
+  - first:
+      213: 6798168713902529083
+    second: shovelknight_spritesheet_supplement_alternate(1)_62
+  - first:
+      213: -8493118862140540286
+    second: shovelknight_spritesheet_supplement_alternate(1)_63
+  - first:
+      213: -8975070988078739780
+    second: shovelknight_spritesheet_supplement_alternate(1)_64
+  - first:
+      213: -1456947457875599255
+    second: shovelknight_spritesheet_supplement_alternate(1)_65
+  - first:
+      213: 8619400912858662351
+    second: shovelknight_spritesheet_supplement_alternate(1)_66
+  - first:
+      213: -1541278937280669867
+    second: shovelknight_spritesheet_supplement_alternate(1)_67
+  - first:
+      213: -3163835622417977922
+    second: shovelknight_spritesheet_supplement_alternate(1)_68
+  - first:
+      213: 8694155336132549121
+    second: shovelknight_spritesheet_supplement_alternate(1)_69
+  - first:
+      213: -6100672910825421923
+    second: shovelknight_spritesheet_supplement_alternate(1)_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9425e3cf9bd4284d0800000000000000
+      internalID: -3133856929500212663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 863
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271298b6a05d81340800000000000000
+      internalID: 4834848440712765810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 863
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25777f5b09750e4f0800000000000000
+      internalID: -801544454632147118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 863
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd9c9bcac5aef200800000000000000
+      internalID: 215792122578378183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 829
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f498046c23a8860800000000000000
+      internalID: 7532889153798229825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_5
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 829
+        width: 34
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d775081570ef819a0800000000000000
+      internalID: -6261975974473083011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_6
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 792
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.44, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06250f512803f900800000000000000
+      internalID: 716925705103156750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_7
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 795
+        width: 32
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ad66fea074d7020800000000000000
+      internalID: 2341105493594266222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_8
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 795
+        width: 32
+        height: 30
+      alignment: 9
+      pivot: {x: 0.52, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8eb32f83c8dff60800000000000000
+      internalID: 8069760283527866534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_9
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 792
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.44, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9c156afa1418060800000000000000
+      internalID: 6953911522302216688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_10
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 795
+        width: 35
+        height: 31
+      alignment: 9
+      pivot: {x: 0.375, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed95274e03d8a6360800000000000000
+      internalID: 7163693398416841182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_11
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 796
+        width: 36
+        height: 29
+      alignment: 9
+      pivot: {x: 0.36, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ecbaf1a74c630a0800000000000000
+      internalID: -6902113350102299021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 758
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48017236deb9040d0800000000000000
+      internalID: -3440578671437999996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 721
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c43fbe363a79f50800000000000000
+      internalID: 6888153804642143376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 687
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992f0227802fb2100800000000000000
+      internalID: 84427136124908185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 645
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bcfce6289a88170800000000000000
+      internalID: 8180975100788460438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_16
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 649
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc40fa69893ba5f0800000000000000
+      internalID: -744438051032249146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_17
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 645
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf7a67221e755570800000000000000
+      internalID: 8454802491893776316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_18
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 647
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354021b958e9f1140800000000000000
+      internalID: 4692643633412834387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_19
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 646
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01140e4635e8f05f0800000000000000
+      internalID: -788254920940699376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_20
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 644
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ae0440fbf430330800000000000000
+      internalID: 3675869402693167618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_21
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 638
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bea44e1ff7ae840800000000000000
+      internalID: 5254152592175065933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 597
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba5ed244d686a890800000000000000
+      internalID: -7447116687597479246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_23
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 603
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22557fe49cced1370800000000000000
+      internalID: 8295046438043735330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_24
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 597
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c717a85b794248df0800000000000000
+      internalID: -178977851183566468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_25
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 594
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208a9621a83cad970800000000000000
+      internalID: 8780545421294020610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_26
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 557
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff23ac24b1c190c0800000000000000
+      internalID: -4570659167217176584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_27
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 555
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738747266536ee260800000000000000
+      internalID: 7128744482844211255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_28
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 561
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809d5ab9f57b38440800000000000000
+      internalID: 4936991237789309192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_29
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 557
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33564f57474aadd0800000000000000
+      internalID: -2474086673419971777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_30
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 499
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b952fe7cd77e850800000000000000
+      internalID: 6406227292622002952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_31
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 508
+        width: 54
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cbdb082e790db00800000000000000
+      internalID: 851347328651345055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_32
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 510
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a2600cfe043ef80800000000000000
+      internalID: -8078541908109546994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_33
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 503
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5013403c9dc74aa00800000000000000
+      internalID: 766875111281406213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 457
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00b95249b642cd20800000000000000
+      internalID: 3297275638684692494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_35
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 463
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4904869703e35e280800000000000000
+      internalID: -9014730701195951980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_36
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 462
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfa637d9c08716f0800000000000000
+      internalID: -713960411527467048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_37
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 464
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34389e32a252724a0800000000000000
+      internalID: -6618280264476294333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_38
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 458
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7923daf9738fb4080800000000000000
+      internalID: -9201988495815658857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 423
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b3456e4962b50b0800000000000000
+      internalID: -5738950879192270042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_40
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 423
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7c02b184f8992f0800000000000000
+      internalID: -965583105238710323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 395
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1431b451ed64d2250800000000000000
+      internalID: 5921467004715995969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 357
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fce73e865b06a140800000000000000
+      internalID: 4730480924980407536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdafdbbd017093870800000000000000
+      internalID: 8662963127211391707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 323
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7004b256725e1af0800000000000000
+      internalID: -423810646779101062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_45
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 323
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c8ef9191295ac50800000000000000
+      internalID: 6675902659154578461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_46
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 323
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e2d9dbdddf16330800000000000000
+      internalID: 3702519497486052988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaabbdd357e279240800000000000000
+      internalID: 4798355009070414506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_48
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 287
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0224b69714bc9b0800000000000000
+      internalID: -5058877766674276162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_49
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 287
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f668058658b0be0800000000000000
+      internalID: -1509966566978588870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_50
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 287
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ab8f585c50bf1d0800000000000000
+      internalID: -3316050354713871830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 253
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbe40230afe236b0800000000000000
+      internalID: -5317924738658145313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_52
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 253
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbc25b6b90867930800000000000000
+      internalID: 4140638312422624193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d93cf30ee2751b0800000000000000
+      internalID: -5668010065345143539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_54
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 216
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582597aadcff63340800000000000000
+      internalID: 4843339708077003397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_55
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 216
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3136f55237c7060a0800000000000000
+      internalID: -6890370595886767341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_56
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 216
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de85817d140c37f0800000000000000
+      internalID: -631625323233571113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 182
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4758a120a294e900800000000000000
+      internalID: 712855857488484175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 86
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a72131a9956b660800000000000000
+      internalID: 7401201555909802537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_59
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 146
+        width: 65
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1049022a556e37b80800000000000000
+      internalID: -8398115624649190399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_61
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 108
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcbad138fe76d1e0800000000000000
+      internalID: -2173410165706277644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_62
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 109
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a95535d62f75e50800000000000000
+      internalID: 6798168713902529083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_63
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 107
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a71f2b461622a80800000000000000
+      internalID: -8493118862140540286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_64
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 107
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe07a10d74227380800000000000000
+      internalID: -8975070988078739780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960aaec9102e7cbe0800000000000000
+      internalID: -1456947457875599255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.58}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc54e9376734e9770800000000000000
+      internalID: 8619400912858662351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_67
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 29
+        width: 28
+        height: 31
+      alignment: 9
+      pivot: {x: 0.33, y: 0.64}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557189bf8f64c9ae0800000000000000
+      internalID: -1541278937280669867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_68
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 33
+        width: 35
+        height: 24
+      alignment: 9
+      pivot: {x: 0.25, y: 0.66}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdac0e934cc714d0800000000000000
+      internalID: -3163835622417977922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a5f30f638d7a870800000000000000
+      internalID: 8694155336132549121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shovelknight_spritesheet_supplement_alternate(1)_70
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9307637f4e065ba0800000000000000
+      internalID: -6100672910825421923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 037f6a1febf0baa4487adbee147d9bb5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      shovelknight_spritesheet_supplement_alternate(1)_0: -3133856929500212663
+      shovelknight_spritesheet_supplement_alternate(1)_1: 4834848440712765810
+      shovelknight_spritesheet_supplement_alternate(1)_10: 7163693398416841182
+      shovelknight_spritesheet_supplement_alternate(1)_11: -6902113350102299021
+      shovelknight_spritesheet_supplement_alternate(1)_12: -3440578671437999996
+      shovelknight_spritesheet_supplement_alternate(1)_13: 6888153804642143376
+      shovelknight_spritesheet_supplement_alternate(1)_14: 84427136124908185
+      shovelknight_spritesheet_supplement_alternate(1)_15: 8180975100788460438
+      shovelknight_spritesheet_supplement_alternate(1)_16: -744438051032249146
+      shovelknight_spritesheet_supplement_alternate(1)_17: 8454802491893776316
+      shovelknight_spritesheet_supplement_alternate(1)_18: 4692643633412834387
+      shovelknight_spritesheet_supplement_alternate(1)_19: -788254920940699376
+      shovelknight_spritesheet_supplement_alternate(1)_2: -801544454632147118
+      shovelknight_spritesheet_supplement_alternate(1)_20: 3675869402693167618
+      shovelknight_spritesheet_supplement_alternate(1)_21: 5254152592175065933
+      shovelknight_spritesheet_supplement_alternate(1)_22: -7447116687597479246
+      shovelknight_spritesheet_supplement_alternate(1)_23: 8295046438043735330
+      shovelknight_spritesheet_supplement_alternate(1)_24: -178977851183566468
+      shovelknight_spritesheet_supplement_alternate(1)_25: 8780545421294020610
+      shovelknight_spritesheet_supplement_alternate(1)_26: -4570659167217176584
+      shovelknight_spritesheet_supplement_alternate(1)_27: 7128744482844211255
+      shovelknight_spritesheet_supplement_alternate(1)_28: 4936991237789309192
+      shovelknight_spritesheet_supplement_alternate(1)_29: -2474086673419971777
+      shovelknight_spritesheet_supplement_alternate(1)_3: 215792122578378183
+      shovelknight_spritesheet_supplement_alternate(1)_30: 6406227292622002952
+      shovelknight_spritesheet_supplement_alternate(1)_31: 851347328651345055
+      shovelknight_spritesheet_supplement_alternate(1)_32: -8078541908109546994
+      shovelknight_spritesheet_supplement_alternate(1)_33: 766875111281406213
+      shovelknight_spritesheet_supplement_alternate(1)_34: 3297275638684692494
+      shovelknight_spritesheet_supplement_alternate(1)_35: -9014730701195951980
+      shovelknight_spritesheet_supplement_alternate(1)_36: -713960411527467048
+      shovelknight_spritesheet_supplement_alternate(1)_37: -6618280264476294333
+      shovelknight_spritesheet_supplement_alternate(1)_38: -9201988495815658857
+      shovelknight_spritesheet_supplement_alternate(1)_39: -5738950879192270042
+      shovelknight_spritesheet_supplement_alternate(1)_4: 7532889153798229825
+      shovelknight_spritesheet_supplement_alternate(1)_40: -965583105238710323
+      shovelknight_spritesheet_supplement_alternate(1)_41: 5921467004715995969
+      shovelknight_spritesheet_supplement_alternate(1)_42: 4730480924980407536
+      shovelknight_spritesheet_supplement_alternate(1)_43: 8662963127211391707
+      shovelknight_spritesheet_supplement_alternate(1)_44: -423810646779101062
+      shovelknight_spritesheet_supplement_alternate(1)_45: 6675902659154578461
+      shovelknight_spritesheet_supplement_alternate(1)_46: 3702519497486052988
+      shovelknight_spritesheet_supplement_alternate(1)_47: 4798355009070414506
+      shovelknight_spritesheet_supplement_alternate(1)_48: -5058877766674276162
+      shovelknight_spritesheet_supplement_alternate(1)_49: -1509966566978588870
+      shovelknight_spritesheet_supplement_alternate(1)_5: -6261975974473083011
+      shovelknight_spritesheet_supplement_alternate(1)_50: -3316050354713871830
+      shovelknight_spritesheet_supplement_alternate(1)_51: -5317924738658145313
+      shovelknight_spritesheet_supplement_alternate(1)_52: 4140638312422624193
+      shovelknight_spritesheet_supplement_alternate(1)_53: -5668010065345143539
+      shovelknight_spritesheet_supplement_alternate(1)_54: 4843339708077003397
+      shovelknight_spritesheet_supplement_alternate(1)_55: -6890370595886767341
+      shovelknight_spritesheet_supplement_alternate(1)_56: -631625323233571113
+      shovelknight_spritesheet_supplement_alternate(1)_57: 712855857488484175
+      shovelknight_spritesheet_supplement_alternate(1)_58: 7401201555909802537
+      shovelknight_spritesheet_supplement_alternate(1)_59: -8398115624649190399
+      shovelknight_spritesheet_supplement_alternate(1)_6: 716925705103156750
+      shovelknight_spritesheet_supplement_alternate(1)_60: 7805249684751413964
+      shovelknight_spritesheet_supplement_alternate(1)_61: -2173410165706277644
+      shovelknight_spritesheet_supplement_alternate(1)_62: 6798168713902529083
+      shovelknight_spritesheet_supplement_alternate(1)_63: -8493118862140540286
+      shovelknight_spritesheet_supplement_alternate(1)_64: -8975070988078739780
+      shovelknight_spritesheet_supplement_alternate(1)_65: -1456947457875599255
+      shovelknight_spritesheet_supplement_alternate(1)_66: 8619400912858662351
+      shovelknight_spritesheet_supplement_alternate(1)_67: -1541278937280669867
+      shovelknight_spritesheet_supplement_alternate(1)_68: -3163835622417977922
+      shovelknight_spritesheet_supplement_alternate(1)_69: 8694155336132549121
+      shovelknight_spritesheet_supplement_alternate(1)_7: 2341105493594266222
+      shovelknight_spritesheet_supplement_alternate(1)_70: -6100672910825421923
+      shovelknight_spritesheet_supplement_alternate(1)_8: 8069760283527866534
+      shovelknight_spritesheet_supplement_alternate(1)_9: 6953911522302216688
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
